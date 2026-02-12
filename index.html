@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai Events - Premier Experience</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            yellow: '#FACC15', // Vibrant Yellow
+                            dark: '#111827',   // Dark Gray/Black
+                            gray: '#1F2937',   // Lighter Gray
+                            light: '#F3F4F6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #111827;
+            color: #F3F4F6;
+        }
+
+        .glass-panel {
+            background: rgba(31, 41, 55, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(250, 204, 21, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #FACC15, #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-brand-yellow selection:text-brand-dark">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold text-brand-yellow tracking-wider">DUBAI<span
+                            class="text-white">EVENTS</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home"
+                            class="hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="#events"
+                            class="hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Events</a>
+                        <a href="#gallery"
+                            class="hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Gallery</a>
+                        <a href="#dashboard"
+                            class="bg-brand-yellow text-brand-dark hover:bg-yellow-400 px-4 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105">Dashboard</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image Placeholder (Modern Gradient) -->
+        <div
+            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1512453979798-5ea904ac66de?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center">
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-dark/50 to-brand-dark"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+                Experience <span class="text-brand-yellow">Luxury</span> Events<br>
+                in <span class="gradient-text">Dubai</span>
+            </h1>
+            <p class="mt-4 text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                Discover exclusive gatherings, nightlife, and cultural spectacles in the heart of the city.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#events"
+                    class="px-8 py-4 bg-brand-yellow text-brand-dark font-bold rounded-full hover:bg-yellow-500 transition-all transform hover:-translate-y-1 shadow-lg shadow-yellow-500/20">
+                    Explore Events
+                </a>
+                <a href="#dashboard"
+                    class="px-8 py-4 border border-brand-yellow text-brand-yellow font-bold rounded-full hover:bg-brand-yellow/10 transition-all">
+                    Manage Events
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Event <span
+                        class="text-brand-yellow">Gallery</span></h2>
+                <div class="w-24 h-1 bg-brand-yellow mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl h-80 hover:shadow-2xl hover:shadow-yellow-500/10 transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1518684079855-61f4304c986a?q=80&w=2070&auto=format&fit=crop"
+                        alt="Dubai Night"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Downtown Skyline</h3>
+                            <p class="text-brand-yellow text-sm">Dubai Mall Events</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl h-80 hover:shadow-2xl hover:shadow-yellow-500/10 transition-all duration-300 md:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1582657233895-0f37a3ec7179?q=80&w=2070&auto=format&fit=crop"
+                        alt="Luxury Event"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Burj Al Arab Gala</h3>
+                            <p class="text-brand-yellow text-sm">Exclusive VIP Night</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl h-80 hover:shadow-2xl hover:shadow-yellow-500/10 transition-all duration-300 md:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?q=80&w=2070&auto=format&fit=crop"
+                        alt="Concert"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Desert Safari Beats</h3>
+                            <p class="text-brand-yellow text-sm">Outdoor Music Festival</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl h-80 hover:shadow-2xl hover:shadow-yellow-500/10 transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1546412414-b4a0f8bfd477?q=80&w=2187&auto=format&fit=crop"
+                        alt="Fireworks"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">New Year Celebration</h3>
+                            <p class="text-brand-yellow text-sm">Palm Jumeirah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Event <span
+                            class="text-brand-yellow">Dashboard</span></h2>
+                    <p class="text-gray-400 mt-2">Manage your upcoming Dubai events</p>
+                </div>
+                <button onclick="toggleAddEventModal()"
+                    class="hidden md:flex items-center gap-2 bg-brand-yellow text-brand-dark px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition-colors">
+                    <i class="fas fa-plus"></i> Add Event
+                </button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+                <div class="glass-panel p-6 rounded-2xl border-l-4 border-brand-yellow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-gray-400 text-sm font-medium">Total Events</p>
+                            <h3 class="text-3xl font-bold text-white mt-2" id="total-events">12</h3>
+                        </div>
+                        <div class="p-3 bg-brand-yellow/10 rounded-lg text-brand-yellow">
+                            <i class="fas fa-calendar-alt text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- More stats can be added here -->
+            </div>
+
+            <!-- Event Table -->
+            <div class="glass-panel rounded-2xl overflow-hidden shadow-xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-800 text-gray-400 text-sm uppercase tracking-wider">
+                            <tr>
+                                <th class="p-6 font-semibold">Event Name</th>
+                                <th class="p-6 font-semibold">Start Date</th>
+                                <th class="p-6 font-semibold">End Date</th>
+                                <th class="p-6 font-semibold">Time</th>
+                                <th class="p-6 font-semibold">Status</th>
+                                <th class="p-6 font-semibold text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="events-table-body" class="divide-y divide-gray-800">
+                            <!-- JS will populate this -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Mobile Add Button -->
+            <button onclick="toggleAddEventModal()"
+                class="md:hidden fixed bottom-6 right-6 w-14 h-14 bg-brand-yellow text-brand-dark rounded-full shadow-lg flex items-center justify-center text-2xl z-40">
+                <i class="fas fa-plus"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-500">&copy; 2026 Dubai Events. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Add Event Modal -->
+    <div id="add-event-modal" class="fixed inset-0 z-[100] hidden">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="toggleAddEventModal()"></div>
+
+        <!-- Modal Content -->
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-lg p-4">
+            <div class="bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl p-8 relative">
+                <button onclick="toggleAddEventModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+
+                <h3 class="text-2xl font-bold text-white mb-6">Create New Event</h3>
+
+                <form id="add-event-form" class="space-y-4">
+                    <div>
+                        <label class="block text-gray-400 text-sm font-bold mb-2">Event Name</label>
+                        <input type="text" id="event-name"
+                            class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-yellow focus:ring-1 focus:ring-brand-yellow transition-colors"
+                            placeholder="e.g., Dubai Jazz Festival" required>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2">Start Date</label>
+                            <input type="date" id="start-date"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-yellow"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2">End Date</label>
+                            <input type="date" id="end-date"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-yellow"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2">Time</label>
+                            <input type="time" id="event-time"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-yellow"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2">Status</label>
+                            <select id="event-status"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-yellow">
+                                <option value="upcoming">Upcoming</option>
+                                <option value="ongoing">Ongoing</option>
+                                <option value="completed">Completed</option>
+                                <option value="cancelled">Cancelled</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-brand-yellow text-brand-dark font-bold py-4 rounded-xl hover:bg-yellow-400 transition-colors mt-6">
+                        Add Event
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
